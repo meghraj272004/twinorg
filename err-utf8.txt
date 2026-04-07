@@ -1,0 +1,97 @@
+﻿node.exe : [31mΓ£ù[39m 
+Build failed in 1.01s
+At line:1 char:1
++ & "C:\Program 
+Files\nodejs/node.exe" 
+"C:\Program 
+Files\nodejs/node_mo ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo        
+      : NotSpecified: (  
+  [31mΓ£ù[39m Build fa   
+ iled in 1.01s:String)    
+ [], RemoteException
+    + FullyQualifiedError 
+   Id : NativeCommandErr  
+  or
+ 
+[31merror during build:
+[31m[vite]: Rollup 
+failed to resolve import 
+"react-is" from "C:/Users/
+ASUS/Downloads/digital twn
+in/digital-twin-main/node_
+modules/recharts/es6/util/
+ReactUtils.js".
+This is most likely 
+unintended because it can 
+break your application at 
+runtime.
+If you do want to 
+externalize this module 
+explicitly add it to
+`build.rollupOptions.exter
+nal`[31m
+    at viteLog (file:///C:
+/Users/ASUS/Downloads/digi
+tal%20twnin/digital-twin-m
+ain/node_modules/vite/dist
+/node/chunks/dep-D4NMHUTW.
+js:46374:15)
+    at file:///C:/Users/AS
+US/Downloads/digital%20twn
+in/digital-twin-main/node_
+modules/vite/dist/node/chu
+nks/dep-D4NMHUTW.js:46432:
+18
+    at onwarn (file:///C:/
+Users/ASUS/Downloads/digit
+al%20twnin/digital-twin-ma
+in/node_modules/@vitejs/pl
+ugin-react/dist/index.js:7
+6:7)
+    at file:///C:/Users/AS
+US/Downloads/digital%20twn
+in/digital-twin-main/node_
+modules/vite/dist/node/chu
+nks/dep-D4NMHUTW.js:46430:
+7
+    at onRollupLog (file:/
+//C:/Users/ASUS/Downloads/
+digital%20twnin/digital-tw
+in-main/node_modules/vite/
+dist/node/chunks/dep-D4NMH
+UTW.js:46422:5)
+    at onLog (file:///C:/U
+sers/ASUS/Downloads/digita
+l%20twnin/digital-twin-mai
+n/node_modules/vite/dist/n
+ode/chunks/dep-D4NMHUTW.js
+:46072:7)
+    at file:///C:/Users/AS
+US/Downloads/digital%20twn
+in/digital-twin-main/node_
+modules/rollup/dist/es/sha
+red/node-entry.js:21028:32
+    at Object.logger [as 
+onLog] (file:///C:/Users/A
+SUS/Downloads/digital%20tw
+nin/digital-twin-main/node
+_modules/rollup/dist/es/sh
+ared/node-entry.js:23023:9
+)
+    at ModuleLoader.handle
+InvalidResolvedId (file://
+/C:/Users/ASUS/Downloads/d
+igital%20twnin/digital-twi
+n-main/node_modules/rollup
+/dist/es/shared/node-entry
+.js:21767:26)
+    at file:///C:/Users/AS
+US/Downloads/digital%20twn
+in/digital-twin-main/node_
+modules/rollup/dist/es/sha
+red/node-entry.js:21725:26
+[39m
